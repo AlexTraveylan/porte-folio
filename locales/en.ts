@@ -28,9 +28,9 @@ export default {
   "contact.label": "Contact",
   "contact.aria": "Link to the contact page",
   "home.title": "Alex Travelan - Python Developer",
-  "hero.title": "Freelance Full Stack Python Developer",
+  "hero.title": "Freelance Python Machine Learning Engineer",
   "hero.description":
-    "I help companies with their Python development projects. Short or long-term missions, I integrate quickly to deliver quality solutions, with advanced hands-on practice of AI-assisted development (Claude Code).",
+    "I ship machine learning models and reliable Python APIs to production (reranking and hybrid search at Cdiscount), and I speed teams up with AI agents (Claude Code, MCP servers). Short or long-term missions, on-site in Bordeaux or remote.",
   "hero.cta.contact": "Let's discuss your project",
   "hero.aria.linkedin": "View my LinkedIn profile",
   "hero.aria.github": "Check out my GitHub",
@@ -114,7 +114,7 @@ export default {
   for: "for",
   "home.params.title": "Alex Travelan - Developer - Website & Software",
   "home.params.description":
-    "A french freelance full stack web (website) and sofware developer, Bordeaux, France. Python API with Django, FastAPI, Typescript with React. Wordpress.",
+    "Freelance Python Machine Learning Engineer in Bordeaux, France: shipping models to production, MLOps, FastAPI APIs, AI agents (Claude Code).",
   openMenu: "Open menu",
   closeMenu: "Close menu",
   "calcRush.title": "Calc Rush",
