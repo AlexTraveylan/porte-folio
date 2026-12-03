@@ -48,8 +48,8 @@ export default function Home() {
         alternateName: "Alex Traveylan",
         jobTitle:
           locale === "fr"
-            ? "Développeur Full Stack Python"
-            : "Full Stack Python Developer",
+            ? "Machine Learning Engineer Python"
+            : "Python Machine Learning Engineer",
         url: baseUrl,
         sameAs: [linkedinUrl, githubUrl],
       },

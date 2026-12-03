@@ -29,9 +29,9 @@ export default {
   "contact.label": "Contact",
   "contact.aria": "Lien vers la page de contact",
   "home.title": "Alex Travelan - Développeur",
-  "hero.title": "Développeur Full Stack Python Freelance",
+  "hero.title": "Machine Learning Engineer Python Freelance",
   "hero.description":
-    "J'accompagne les entreprises dans leurs projets de développement Python. Missions courtes ou longues, je m'intègre rapidement pour livrer des solutions de qualité, avec une pratique avancée du développement assisté par IA (Claude Code).",
+    "Je mets en production des modèles de machine learning et des API Python fiables (reranking et recherche hybride chez Cdiscount), et j'accélère les équipes avec des agents IA (Claude Code, serveurs MCP). Missions courtes ou longues, sur site à Bordeaux ou à distance.",
   "hero.cta.contact": "Discutons de votre projet",
   "hero.aria.linkedin": "Voir mon profil LinkedIn",
   "hero.aria.github": "Consulter mon GitHub",
@@ -125,7 +125,7 @@ export default {
   "home.params.title":
     "Alex Traveylan - Développeur - Site internet & Logiciel",
   "home.params.description":
-    "Un développeur freelance full stack web (site internet) et logiciel en France. Python API avec Django, FastAPI, Typescript avec React. Wordpress.",
+    "Machine Learning Engineer Python freelance à Bordeaux : mise en production de modèles, MLOps, API FastAPI, agents IA (Claude Code).",
   openMenu: "Ouvrir le menu",
   closeMenu: "Fermer le menu",
   "calcRush.title": "Calc Rush",

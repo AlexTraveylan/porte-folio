@@ -37,7 +37,7 @@ function HeroSection() {
           <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden ring-4 ring-primary/20 ring-offset-4 ring-offset-background">
             <Image
               src="/profil_2.webp"
-              alt="Timothée Demares - Développeur Python Full Stack"
+              alt="Timothée Demares - Machine Learning Engineer Python"
               fill
               className="object-cover"
               priority
@@ -54,16 +54,16 @@ function HeroSection() {
           {/* Expertise badges */}
           <div className="flex flex-wrap justify-center gap-2">
             <Badge variant="secondary" className="text-sm">
-              Python Full Stack
+              Python
             </Badge>
             <Badge variant="secondary" className="text-sm">
               Machine Learning
             </Badge>
             <Badge variant="secondary" className="text-sm">
-              Data Science
+              MLOps
             </Badge>
             <Badge variant="secondary" className="text-sm">
-              AI-Assisted Dev
+              AI Agents (Claude Code)
             </Badge>
           </div>
 

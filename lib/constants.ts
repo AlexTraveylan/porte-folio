@@ -4,7 +4,8 @@ export const myEmail = "timothee.demares@gmail.com"
 export const githubUrl = "https://github.com/AlexTraveylan"
 export const linkedinUrl = "https://www.linkedin.com/in/tdemares/"
 
-export const startDate = new Date("2023-03-01")
+// Start of Python practice (self-taught, May 2022): drives years of experience and the daily rate
+export const startDate = new Date("2022-05-01")
 
 export const ecoIndex: EcoIndex = {
   score: 83,
