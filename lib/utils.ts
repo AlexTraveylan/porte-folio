@@ -11,7 +11,7 @@ export function cn(...inputs: ClassValue[]) {
  * - 0 to 5 years: linear evolution from 250€ to 500€ (monthly)
  * - 5 to 10 years: linear evolution from 500€ to 700€ (monthly)
  * - After 10 years: +5€ per month
- * - +50€ added on top of the computed rate
+ * - +80€ added on top of the computed rate
  * - Rounded down to nearest 10
  */
 export function computeTjm(startDate: Date): number {
@@ -36,7 +36,7 @@ export function computeTjm(startDate: Date): number {
     tjm = 700 + monthsAfter120 * 5
   }
 
-  tjm += 50
+  tjm += 80
 
   // Round down to nearest 10
   return Math.floor(tjm / 10) * 10
